@@ -1,0 +1,36 @@
+  GRP layers/
+  GRP layers/dense/
+  GRP layers/dense/vars/
+  DS  layers/dense/vars/0  shape=(520, 256)
+  DS  layers/dense/vars/1  shape=(256,)
+  GRP layers/dense_1/
+  GRP layers/dense_1/vars/
+  DS  layers/dense_1/vars/0  shape=(256, 128)
+  DS  layers/dense_1/vars/1  shape=(128,)
+  GRP layers/dense_2/
+  GRP layers/dense_2/vars/
+  DS  layers/dense_2/vars/0  shape=(128, 5)
+  DS  layers/dense_2/vars/1  shape=(5,)
+  GRP layers/dropout/
+  GRP layers/dropout/vars/
+  GRP layers/dropout_1/
+  GRP layers/dropout_1/vars/
+  GRP layers/flatten/
+  GRP layers/flatten/vars/
+  GRP layers/input_layer/
+  GRP layers/input_layer/vars/
+  GRP optimizer/
+  GRP optimizer/vars/
+  DS  optimizer/vars/10  shape=(128, 5)
+  DS  optimizer/vars/11  shape=(128, 5)
+  DS  optimizer/vars/12  shape=(5,)
+  DS  optimizer/vars/13  shape=(5,)
+  DS  optimizer/vars/2  shape=(520, 256)
+  DS  optimizer/vars/3  shape=(520, 256)
+  DS  optimizer/vars/4  shape=(256,)
+  DS  optimizer/vars/5  shape=(256,)
+  DS  optimizer/vars/6  shape=(256, 128)
+  DS  optimizer/vars/7  shape=(256, 128)
+  DS  optimizer/vars/8  shape=(128,)
+  DS  optimizer/vars/9  shape=(128,)
+  GRP vars/
